@@ -4,10 +4,10 @@ Welcome to the HumHub GitHum Theme wiki!
 The following documentations are to better use this theme.
 
 #### Gitter Module
-`TBA`
+[Here](https://github.com/GreenMeteor/humhub-githum-theme/wiki/Gitter-Module)
 
 #### GitHub Module
-`TBA`
+[here](https://github.com/GreenMeteor/humhub-githum-theme/wiki/GitHub-Module)
 
 #### Tracker Module
-`TBA`
+[Here](https://github.com/GreenMeteor/humhub-githum-theme/wiki/Tracker-Module)
