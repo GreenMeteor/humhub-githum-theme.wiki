@@ -1,7 +1,7 @@
 Welcome to the HumHub GitHum Theme wiki!
 
 ### Docs
-The following documentations are to better use this theme.
+The following documentation is to better use this theme.
 
 #### Gitter Module
 [Here](https://github.com/GreenMeteor/humhub-githum-theme/wiki/Gitter-Module)
@@ -11,3 +11,6 @@ The following documentations are to better use this theme.
 
 #### Tracker Module
 [Here](https://github.com/GreenMeteor/humhub-githum-theme/wiki/Tracker-Module)
+
+### Walkthroughs & Guides
+[MOVED HERE](https://greenmeteor.github.io/docs/themes/)
